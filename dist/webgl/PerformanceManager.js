@@ -1,0 +1,1 @@
+export function quality(){const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const mobile=matchMedia('(max-width: 760px)').matches;const low=(navigator.hardwareConcurrency||4)<=2||(navigator.deviceMemory||8)<=2;return {reduced,mobile,low,dpr:Math.min(devicePixelRatio,mobile?1.25:1.75),particles:mobile?800:2200,strands:mobile?14:30};}

@@ -1,0 +1,1 @@
+export class CameraController{constructor(camera){this.camera=camera;}update(mouse,progress){const c=this.camera;c.position.x+=( (mouse.x-.5)*.08-c.position.x)*.035;c.position.y+=((mouse.y-.5)*.05-c.position.y)*.035;c.position.z+=(2.8-progress*.12-c.position.z)*.025;c.lookAt(0,0,0);}}
