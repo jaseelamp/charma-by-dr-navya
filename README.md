@@ -34,3 +34,10 @@ Canonical origin is the private Sites address; update canonical and Open Graph U
 Reduced oversized section spacing; added Charma seal and brand ribbon, interactive three-topic WebGL Skin Atlas, consultation principles, expandable FAQs, and Skin Notes with AAD reading links.
 
 Hero video: Ron Lach, Pexels, https://www.pexels.com/video/close-up-video-of-woman-applying-serum-on-her-face-8131889/ under https://www.pexels.com/license/ . 14-second muted excerpt, 1600px H.264 MP4, approximately 1.6 MB. Stock model; no patient or endorsement claim. Playback pauses offscreen, on reduced motion, when the page is hidden, and via controls.
+
+## Original dark hero restoration
+
+The local hero now uses `charma-original-skin.mp4`: a silent 16-second cinematic camera-movement loop made from the original generated campaign image. A cosine-eased 2.5% push-in returns to its starting frame without a jump. Original desktop and mobile espresso overlays are restored, with no additional video colour filter. This is an animated still, not newly filmed or AI-generated subject movement. The earlier stock clip is retained but no longer used by the hero.
+
+## Doctor photograph
+User-supplied Dr. Navya event photograph restored for clarity with image generation and installed on the homepage, About and Dr. Navya profile. Original and enhanced full-resolution files are retained in assets/originals. No credentials or event details were inferred.
